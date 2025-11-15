@@ -1,0 +1,55 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(20, 20, 20);
+    color: #f0e5e5;
+    margin: 0;
+    padding: 30px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.review {
+    background-color: rgb(40, 40, 40);
+    border-radius: 8px;
+    border: 2px solid #523535;
+    padding: 20px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+
+.nameCard {
+    font-weight: 800;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.textCard {
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.starWrapper {
+    position: relative;
+    display: inline-block; 
+    font-size: 24px;
+}
+
+.stars {
+    position: absolute;
+    top: 0;
+    left: 0;
+    white-space: nowrap;
+}
+
+.emptyStar {
+    color: #555;
+    position: relative;
+}
+
+.fullStar {
+    color: gold;
+    overflow: hidden;
+}
